@@ -1,0 +1,9 @@
+# Listen on all interfaces so other devices on your LAN can connect.
+# Use the "Network URL" Streamlit prints (private IP), not necessarily the "External URL".
+[server]
+address = "0.0.0.0"
+port = 8501
+headless = true
+
+[browser]
+gatherUsageStats = false
